@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solutions — Solvora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Solvora Home">
+      <svg class="brand-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="18" cy="18" r="15.5" stroke="currentColor" stroke-width="1.5" />
+        <path d="M8.5 22.5L14.5 14.5L19.2 19.8L22.6 16.2L27.5 22.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span class="brand-name">Solvora</span>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="solutions.html" class="nav-link active">Solutions</a>
+      <a href="showcase.html" class="nav-link">Showcase</a>
+      <a href="pricing.html" class="nav-link">Pricing</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" data-action="open-search" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20L16.2 16.2" />
+        </svg>
+      </button>
+      <button type="button" class="icon-btn" data-action="open-menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7H20" />
+          <path d="M4 12H20" />
+          <path d="M4 17H20" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="subpage-hero">
+      <span class="section-eyebrow">SOLVORA SOLUTIONS</span>
+      <h1 class="hero-title">
+        Engineered <em>For</em><br />
+        Modern Workflows
+      </h1>
+      <p class="hero-subtitle">
+        From spatial 3D storytelling to real-time team collaboration, Solvora gives designers and engineers a unified studio without friction.
+      </p>
+      <a href="showcase.html" class="cta-pill">
+        <span class="cta-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12H19" />
+            <path d="M13 6L19 12L13 18" />
+          </svg>
+        </span>
+        <span class="cta-text">EXPLORE SHOWCASE</span>
+      </a>
+    </section>
+
+    <section id="build" class="page-section">
+      <div class="cards-grid-3">
+        <article class="glass-card">
+          <div>
+            <span class="card-tag">01 / Build Easily</span>
+            <h2 class="card-title">Visual Scene Composer</h2>
+            <p class="card-text">
+              Assemble scroll-synchronized sequences, glassmorphic UI layers, and responsive typography in minutes.
+            </p>
+            <ul class="card-list">
+              <li>60fps canvas frame scrubbing</li>
+              <li>Zero-overlay transparent layering</li>
+              <li>Adaptive viewport scaling</li>
+            </ul>
+          </div>
+          <a href="showcase.html" class="cta-pill">
+            <span class="cta-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12H19" />
+                <path d="M13 6L19 12L13 18" />
+              </svg>
+            </span>
+            <span class="cta-text">SEE EXAMPLES</span>
+          </a>
+        </article>
+
+        <article id="collaborate" class="glass-card featured">
+          <div>
+            <span class="card-tag">02 / Work Together</span>
+            <h2 class="card-title">Live Studio Sync</h2>
+            <p class="card-text">
+              Collaborate across architecture, product, and engineering teams with instant preview links and shared design tokens.
+            </p>
+            <ul class="card-list">
+              <li>Shared component libraries</li>
+              <li>Frame-accurate review comments</li>
+              <li>Role-based workspace permissions</li>
+            </ul>
+          </div>
+          <a href="pricing.html" class="cta-pill">
+            <span class="cta-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12H19" />
+                <path d="M13 6L19 12L13 18" />
+              </svg>
+            </span>
+            <span class="cta-text">VIEW TEAM PLANS</span>
+          </a>
+        </article>
+
+        <article class="glass-card">
+          <div>
+            <span class="card-tag">03 / Secure &amp; Reliable</span>
+            <h2 class="card-title">Global Edge Delivery</h2>
+            <p class="card-text">
+              Deploy high-resolution image sequences and static assets globally with enterprise-grade encryption and uptime.
+            </p>
+            <ul class="card-list">
+              <li>99.99% SLA availability</li>
+              <li>Automated asset preloading</li>
+              <li>SOC 2 &amp; SSO ready</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="cta-pill">
+            <span class="cta-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12H19" />
+                <path d="M13 6L19 12L13 18" />
+              </svg>
+            </span>
+            <span class="cta-text">TALK TO SALES</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="scroll-section align-right">
+      <div class="glass-panel">
+        <span class="section-eyebrow">BUILT FOR SPEED</span>
+        <h2 class="section-title">From Concept <em>To Launch</em></h2>
+        <p class="section-copy">
+          Every Solvora workflow is crafted to keep your creative vision front and center while handling performance automatically.
+        </p>
+        <a href="contact.html" class="cta-pill">
+          <span class="cta-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12H19" />
+              <path d="M13 6L19 12L13 18" />
+            </svg>
+          </span>
+          <span class="cta-text">START A PROJECT</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-copy">&copy; 2027 Solvora Studio. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="showcase.html">Showcase</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

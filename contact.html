@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Solvora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Solvora Home">
+      <svg class="brand-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="18" cy="18" r="15.5" stroke="currentColor" stroke-width="1.5" />
+        <path d="M8.5 22.5L14.5 14.5L19.2 19.8L22.6 16.2L27.5 22.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span class="brand-name">Solvora</span>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="solutions.html" class="nav-link">Solutions</a>
+      <a href="showcase.html" class="nav-link">Showcase</a>
+      <a href="pricing.html" class="nav-link">Pricing</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" data-action="open-search" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20L16.2 16.2" />
+        </svg>
+      </button>
+      <button type="button" class="icon-btn" data-action="open-menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7H20" />
+          <path d="M4 12H20" />
+          <path d="M4 17H20" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="subpage-hero">
+      <span class="section-eyebrow">CONTACT SOLVORA</span>
+      <h1 class="hero-title">
+        Let&rsquo;s Build <em>Your</em><br />
+        Brighter Future
+      </h1>
+      <p class="hero-subtitle">
+        Tell us about your project, timeline, or team requirements. We respond to every inquiry within one business day.
+      </p>
+    </section>
+
+    <section class="page-section">
+      <div class="cards-grid-2">
+        <article class="glass-card">
+          <div>
+            <span class="card-tag">Send a Message</span>
+            <h2 class="card-title">Start a Conversation</h2>
+            <p class="card-text">Share your details below and our studio team will get right back to you.</p>
+          </div>
+
+          <form id="contact-form" class="contact-form" style="margin-top: 24px;">
+            <div class="form-field">
+              <label class="form-label" for="contact-name">Full Name</label>
+              <input id="contact-name" type="text" class="form-input" placeholder="Elena Vance" required />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contact-email">Work Email</label>
+              <input id="contact-email" type="email" class="form-input" placeholder="elena@studio.com" required />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contact-topic">Topic</label>
+              <select id="contact-topic" class="form-select">
+                <option value="solutions">Solutions &amp; Workflows</option>
+                <option value="showcase">Custom 3D Showcase</option>
+                <option value="pricing">Studio Pro / Enterprise Plan</option>
+                <option value="support">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contact-message">Project Details</label>
+              <textarea id="contact-message" rows="4" class="form-textarea" placeholder="Tell us about what you are building..." required></textarea>
+            </div>
+
+            <button type="submit" class="cta-pill" style="align-self: flex-start; margin-top: 8px;">
+              <span class="cta-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12H19" />
+                  <path d="M13 6L19 12L13 18" />
+                </svg>
+              </span>
+              <span class="cta-text">SEND MESSAGE</span>
+            </button>
+
+            <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article class="glass-card">
+          <div>
+            <span class="card-tag">Studio Channels</span>
+            <h2 class="card-title">Direct Reach</h2>
+            <p class="card-text">
+              Prefer to connect directly? Reach our design and engineering hubs across time zones.
+            </p>
+            <ul class="card-list" style="margin-top: 28px;">
+              <li>Studio Inquiries: hello@solvora.studio</li>
+              <li>Enterprise &amp; Security: enterprise@solvora.studio</li>
+              <li>San Francisco &bull; Zurich &bull; Tokyo</li>
+              <li>Monday &ndash; Friday, 09:00 &ndash; 18:00</li>
+            </ul>
+          </div>
+
+          <a href="index.html" class="cta-pill" style="align-self: flex-start; margin-top: 32px;">
+            <span class="cta-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12H19" />
+                <path d="M13 6L19 12L13 18" />
+              </svg>
+            </span>
+            <span class="cta-text">BACK TO HOME</span>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-copy">&copy; 2027 Solvora Studio. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="showcase.html">Showcase</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
